@@ -1,0 +1,6 @@
+{% for item in site.data.navigation %}
+  <a href="{{ item.link | relative_url }}"{% if page.url == item.link %} aria-current="page"{% endif %}{% if item.icon %} class="button"{% endif %}>
+    {% if item.icon %}{% include icon.html name=item.icon %}{% endif %}
+    {{ item.name }}
+  </a>
+{% endfor %}

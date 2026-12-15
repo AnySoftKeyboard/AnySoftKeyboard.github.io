@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "AnySoftKeyboard official website",
   "scripts": {
-    "build:css": "npx @tailwindcss/cli -i ./css/input.css -o ./css/main.css --minify",
-    "watch:css": "npx @tailwindcss/cli -i ./css/input.css -o ./css/main.css --watch"
+    "build": "bundle exec jekyll build --strict_front_matter",
+    "test": "npm run build && bundle exec ruby script/check.rb",
+    "test:browser": "playwright test --config script/playwright.config.mjs"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.0"
-  }
+    "@playwright/test": "^1.66.0"
+  },
+  "private": true
 }

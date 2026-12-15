@@ -1,51 +1,41 @@
 ---
-layout: default
-title: Language Packs
-description: Download language packs for AnySoftKeyboard. Support for 50+ languages with dictionaries and keyboards.
+title: Language packs
+seo:
+  type: CollectionPage
+  name: AnySoftKeyboard language packs
+description: Find keyboards and dictionaries for AnySoftKeyboard by language. Get language packs from F-Droid or Google Play and view their source on GitHub.
+subtitle: Choose a language, install its pack, then enable it in AnySoftKeyboard.
+wide: true
 ---
-<section class="hero-bg text-white text-center py-10 md:py-14">
-  <div class="max-w-4xl mx-auto px-4">
-    <h1 class="text-3xl md:text-4xl font-bold">Available <span class="text-purple-200">Language Packs</span></h1>
-    <p class="text-lg text-white/80 mt-2">Download additional languages with keyboards and dictionaries</p>
-  </div>
-</section>
-
-<section class="py-12 md:py-16 bg-white">
-  <div class="max-w-4xl mx-auto px-4">
-    <p class="text-center mb-8">
-      <span class="inline-block bg-purple-100 text-purple-800 px-4 py-2 rounded-full font-semibold">
-        {{ site.data.languages.languages | size }} language packs available
-      </span>
-    </p>
-
-    <div class="grid gap-3">
-      {% for language in site.data.languages.languages %}
-      <article class="language-card">
-        <img src="{{ language.icon }}" alt="{{ language.name }} flag" class="w-8 h-6 rounded shadow-sm object-cover" loading="lazy" width="32" height="24">
-        <span class="flex-1 font-medium text-gray-900">{{ language.name }}</span>
-        <div class="flex gap-2">
-          {% if language.github and language.github != "" %}
-          <a href="{{ language.github }}" target="_blank" rel="noopener noreferrer" aria-label="{{ language.name }} on GitHub" class="opacity-70 hover:opacity-100 transition-opacity">
-            <img src="/images/github.png" alt="GitHub" class="w-7 h-7" width="28" height="28" loading="lazy">
-          </a>
-          {% endif %}
-          {% if language.f-droid and language.f-droid != "" %}
-          <a href="{{ language.f-droid }}" target="_blank" rel="noopener noreferrer" aria-label="{{ language.name }} on F-Droid" class="opacity-70 hover:opacity-100 transition-opacity">
-            <img src="/images/fdroid.png" alt="F-Droid" class="w-7 h-7" width="28" height="28" loading="lazy">
-          </a>
-          {% else %}
-          <img src="/images/fdroid.png" alt="Not on F-Droid" class="w-7 h-7 grayscale opacity-30" width="28" height="28" loading="lazy">
-          {% endif %}
-          {% if language.play and language.play != "" and language.play != "#" %}
-          <a href="{{ language.play }}" target="_blank" rel="noopener noreferrer" aria-label="{{ language.name }} on Google Play" class="opacity-70 hover:opacity-100 transition-opacity">
-            <img src="/images/play.png" alt="Google Play" class="w-7 h-7" width="28" height="28" loading="lazy">
-          </a>
-          {% else %}
-          <img src="/images/play.png" alt="Not on Google Play" class="w-7 h-7 grayscale opacity-30" width="28" height="28" loading="lazy">
-          {% endif %}
-        </div>
-      </article>
+{% assign packs = site.data.language_packs %}
+{% assign groups = packs | group_by_exp: "pack", "pack.name | slice: 0" %}
+<nav class="alphabet" aria-label="Jump to a language by first letter">
+  {% for group in groups %}
+    <a href="#letter-{{ group.name | escape }}">{{ group.name | escape }}</a>
+  {% endfor %}
+</nav>
+<p>{{ packs.size }} packs · <a href="{{ '/download/' | relative_url }}">Get the keyboard first</a></p>
+{% for group in groups %}
+  <section class="pack-group" id="letter-{{ group.name | escape }}">
+    <h2>{{ group.name | escape }}</h2>
+    <ul>
+      {% for pack in group.items %}
+        <li>
+          <h3>{{ pack.name | escape }}</h3>
+          <div>
+            {% if pack.play %}
+              <a href="{{ pack.play | escape }}" aria-label="{{ pack.name | escape }} on Google Play">Google Play</a>
+            {% endif %}
+            {% if pack.f-droid %}
+              <a href="{{ pack.f-droid | escape }}" aria-label="{{ pack.name | escape }} on F-Droid">F-Droid</a>
+            {% endif %}
+            {% if pack.github %}
+              <a href="{{ pack.github | escape }}" aria-label="{{ pack.name | escape }} on GitHub">GitHub</a>
+            {% endif %}
+          </div>
+        </li>
       {% endfor %}
-    </div>
-  </div>
-</section>
+    </ul>
+  </section>
+{% endfor %}
+<a class="back" href="#main-content">↑ Back to languages</a>

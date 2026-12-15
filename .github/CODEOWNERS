@@ -1,6 +1,8 @@
-#only organization owner can change the license
-/LICENSE @menny
-#core infra structure team can approve github configuration
-/.github @AnySoftKeyboard/infra
-/.github/CODEOWNERS @AnySoftKeyboard/infra
+# Default reviewers. More specific matches below take precedence.
 * @AnySoftKeyboard/web
+
+# Project license
+/LICENSE @menny
+
+# Repository automation and review rules
+/.github/ @AnySoftKeyboard/infra

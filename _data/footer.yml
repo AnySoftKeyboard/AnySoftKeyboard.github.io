@@ -1,17 +1,8 @@
-- links:
-  - name: About
-    link: /about/
-- links:
-  - name: Download
-    link: /download/
-  - name: Languages
-    link: /languages/
-- links:
-  - name: GitHub
-    link: https://github.com/AnySoftKeyboard/AnySoftKeyboard
-    social_icon: GitHub
-    new_window: true
-  - name: Mastodon
-    link: https://hachyderm.io/@anysoftkeyboard
-    social_icon: Mastodon
-    new_window: true
+- name: Download
+  link: /download/
+- name: Languages
+  link: /languages/
+- name: About
+  link: /about/
+- name: Privacy policy
+  link: /privacy-policy/

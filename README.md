@@ -1,56 +1,30 @@
-## Features
+# AnySoftKeyboard website
 
-* Contact form
-* Pre-built pages
-* Pre-styled components
-* Blog with pagination
-* Post category pages
-* Disqus comments for posts
-* Staff and author system
-* Configurable footer
-* RSS/Atom feed
-* SEO tags
+[Jekyll](https://jekyllrb.com/) builds the site from HTML, Markdown and CSS. Fonts, icons and photos are local. Pages run without JavaScript.
 
-## Setup
+## Preview
 
-1. Add your site and author details in `_config.yml`.
-2. Get a workflow going to see your site's output with Jekyll locally).
+Use the Ruby version in `.ruby-version` and Bundler. On Windows, use RubyInstaller with Devkit.
 
-## Develop
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-This page was built with [Jekyll](http://jekyllrb.com/) version 3.3.1, but should support newer versions as well.
+Open [localhost:4000](http://127.0.0.1:4000/). Jekyll rebuilds on save.
 
-Install the dependencies with [Bundler](http://bundler.io/):
+- Edit pages in the root, shared HTML in `_layouts` and `_includes`, and styles in `css/site.css`.
+- Edit profiles in `_staff_members` and links in `_data`. Put language corrections in `_data/language_overrides.yml` because the Android project replaces `languages.yml`.
 
-~~~bash
-$ bundle install
-~~~
+## Checks
 
-Run `jekyll` commands through Bundler to ensure you're using the right versions:
+Node.js 24 is only needed for testing. HTMLProofer also needs libcurl.
 
-~~~bash
-$ bundle exec jekyll serve
-~~~
+```sh
+npm ci
+npm test
+npx playwright install chromium
+npm run test:browser
+```
 
-### Posts
-
-* Add, update or remove a post in the *Posts* collection.
-* The **Staff Author** field links to members in the **Staff** collection.
-* Documentation pages are organised in the navigation by category, with URLs based on the path inside the `_docs` folder.
-* Change the defaults when new posts are created in `_posts/_defaults.md`.
-
-
-### Staff
-
-* Reused around the site to save multiple editing locations.
-* Add `excluded_in_search: true` to any documentation page's front matter to exclude that page in the search results.
-
-### Navigation
-
-* Exposed as a data file to give clients better access.
-* Set in the *Data* / *Navigation* section.
-
-### Footer
-
-* Exposed as a data file to give clients better access.
-* Set in the *Data* / *Footer* section.
+GitHub Actions checks pull requests and deploys verified builds from `main`.

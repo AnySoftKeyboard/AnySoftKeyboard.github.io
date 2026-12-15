@@ -1,0 +1,96 @@
+# Website corrections keyed by the name in the generated languages file.
+# A null value suppresses an unavailable listing.
+Afrikaans_oss:
+  name: Afrikaans
+Arabic:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.arabic/
+Armenian2:
+  name: Armenian
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.armenian2/
+Belarusian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.belarusian/
+Brazilian:
+  name: Brazilian Portuguese
+Bribri:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.bribri/
+Bulgarian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.bulgarian/
+Coptic:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.coptic/
+Croatian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.croatian/
+Czech:
+  f-droid: https://f-droid.org/packages/org.herrlado.ask.languagepack.czech/
+Finnish:
+  f-droid: https://f-droid.org/packages/com.menny.anysoftkeyboard.finnish/
+Georgian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.georgian/
+Hackerkeyboardlayout:
+  name: Hacker keyboard
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.hackerkeyboardlayout/
+Hawaiian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.hawaiian/
+Hindi:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.hindi/
+Icelandic:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.icelandic/
+Kachin:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.kachin/
+Kurdish:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.kurdish/
+Lithuanian:
+  f-droid: https://f-droid.org/packages/org.herrlado.ask.languagepack.lithuanian/
+Luxembourgish:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.luxembourgish/
+Nias:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.nias/
+Numpad:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.numpad/
+Oldnortharabian:
+  name: Old North Arabian
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.oldnortharabian/
+Ossturkish:
+  name: Turkish
+Persian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.persian/
+Piedmontese:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.piedmontese/
+Pilaga:
+  name: Pilagá
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.pilaga/
+Polish:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.osspolish/
+Portuguese:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.portuguese/
+Romanian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.romanian/
+Russian2:
+  name: Russian
+Rusyn:
+  play: null
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.rusyn/
+Sardinian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.sardinian/
+Serbian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.serbian_oss/
+Sinhala:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.sinhala/
+Slovak:
+  f-droid: https://f-droid.org/packages/org.herrlado.ask.languagepack.slovak/
+Slovene:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.slovene/
+Songhay:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.songhay/
+Spain:
+  name: Spanish
+Swedish:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.swedish/
+Tamazight:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.tamazight/
+Thai:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.thai/
+Ukrainian:
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.ukrainian/
+Urdu:
+  play: https://play.google.com/store/apps/details?id=com.anysoftkeyboard.languagepack.mirfatif.urdu
+  f-droid: https://f-droid.org/packages/com.anysoftkeyboard.languagepack.mirfatif.urdu/
