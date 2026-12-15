@@ -1,53 +1,40 @@
 ---
-layout: default
-title: About AnySoftKeyboard
-description: Meet the team behind AnySoftKeyboard. Open source keyboard for Android.
+title: About
+seo:
+  type: AboutPage
+  name: About AnySoftKeyboard
+heading: Meet the team
+subtitle: The people behind AnySoftKeyboard.
+description: Meet the maintainers and website designer behind AnySoftKeyboard, find contributors on GitHub and read the project’s Apache 2.0 license.
+wide: true
 ---
-<section class="hero-bg text-white text-center py-10 md:py-14">
-  <div class="max-w-4xl mx-auto px-4">
-    <h1 class="text-3xl md:text-4xl font-bold">Our <span class="text-purple-200">Team</span></h1>
-    <p class="text-lg text-white/80 mt-2">The people behind AnySoftKeyboard</p>
-  </div>
-</section>
-
-<section class="py-12 md:py-16 bg-white">
-  <div class="max-w-5xl mx-auto px-4">
-    <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" role="list">
-      {% for member in site.staff_members %}
-      {% unless member.name == "_defaults" %}
-      <li class="staff-card">
-        <figure class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden shadow-lg ring-4 ring-white">
-          <img src="{{ member.image_path }}" alt="{{ member.name }}" loading="lazy" class="w-full h-full object-cover" width="112" height="112">
-        </figure>
-        <h3 class="text-xl font-bold text-gray-900 mb-1">
-          {% if member.link %}
-          <a href="{{ member.link }}" target="_blank" rel="noopener noreferrer" class="hover:text-purple-700">{{ member.name }}</a>
-          {% else %}
-          {{ member.name }}
-          {% endif %}
-        </h3>
-        <p class="text-gray-500 text-sm">{{ member.position }}</p>
+<ul class="team">
+  {% for member in site.staff_members %}
+    {% if member.name %}
+      <li>
+        <img src="{{ member.image_path | relative_url }}" alt="" width="64" height="64">
+        <div>
+          <h2>
+            {% if member.link %}<a href="{{ member.link }}">{{ member.name | escape }} {% include icon.html name="external" %}</a>
+            {% else %}{{ member.name | escape }}{% endif %}
+          </h2>
+          <p>{{ member.position | escape }}</p>
+        </div>
       </li>
-      {% endunless %}
-      {% endfor %}
-    </ul>
-
-    <div class="mt-16 bg-gray-50 border border-gray-200 rounded-2xl p-8">
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">License</h2>
-      <p class="text-gray-600 mb-4">AnySoftKeyboard is licensed under the Apache License, Version 2.0</p>
-      <pre class="bg-gray-900 text-gray-300 p-4 rounded-lg text-sm overflow-x-auto">Copyright 2018 Menny Even-Danan
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.</pre>
-    </div>
-  </div>
+    {% endif %}
+  {% endfor %}
+</ul>
+<p><a href="{{ site.data.site.github }}/graphs/contributors">See all contributors on GitHub {% include icon.html name="external" %}</a></p>
+<section class="prose license">
+  <h2>License</h2>
+  <p>Copyright 2018 Menny Even-Danan</p>
+  <p>Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+  <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.</p>
+  <p>Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.</p>
 </section>

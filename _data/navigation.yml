@@ -1,12 +1,11 @@
-- name: Download
-  link: /download/
-  new_window: false
-  highlight: false
+- name: Features
+  link: /#features
 - name: Languages
   link: /languages/
-  new_window: false
-  highlight: false
 - name: About
   link: /about/
-  new_window: false
-  highlight: false
+- name: Community
+  link: /#community
+- name: Download
+  link: /download/
+  icon: download

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 620 500" width="620" height="500">
+  <defs>
+    <linearGradient id="side">
+      <stop stop-color="#261448" stop-opacity=".12"/>
+      <stop offset=".13" stop-color="#fff" stop-opacity=".26"/>
+      <stop offset=".24" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".82" stop-color="#381262" stop-opacity=".04"/>
+      <stop offset=".96" stop-color="#311151" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="light" x2=".3" y2="1">
+      <stop stop-color="#fff" stop-opacity=".32"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#371477" stop-opacity=".09"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="210%" height="220%">
+      <feDropShadow dx="3" dy="12" stdDeviation="9" flood-color="#482285" flood-opacity=".22"/>
+    </filter>
+    <g id="cap">
+      <rect y="13" width="150" height="145" rx="29" fill="currentColor"/>
+      <rect y="13" width="150" height="145" rx="29" fill="url(#side)"/>
+      <rect x="1" y="1" width="148" height="130" rx="28" stroke="#fff" stroke-opacity=".52" stroke-width="2"/>
+      <rect x="2" y="2" width="146" height="128" rx="27" fill="url(#light)"/>
+      <path d="M20 7Q75 15 130 7" stroke="white" opacity=".25" fill="none" stroke-width="2"/>
+    </g>
+    <path id="star" d="M0-21Q2-2 18 0Q2 2 0 21Q-2 2-18 0Q-2-2 0-21"/>
+  </defs>
+  <g fill="none" stroke="#afa0ec" stroke-width="2.5" stroke-dasharray="6 9" stroke-linecap="round">
+    <path d="M82 305C-89 159 255 104 470 147S623 340 491 368"/>
+    <path d="M104 328C10 441 145 505 270 404"/>
+  </g>
+  <g fill="#7650dc">
+    <use xlink:href="#star" x="74" y="140"/>
+    <use xlink:href="#star" x="548" y="325"/>
+    <use xlink:href="#star" transform="translate(113 115) scale(.55)" fill="#ffac39"/>
+    <use xlink:href="#star" transform="translate(522 355) scale(.55)" fill="#ff926e"/>
+    <use xlink:href="#star" transform="translate(113 452) scale(.7)" fill="#37b69a"/>
+    <circle cx="42" cy="361" r="5" fill="#ff9979"/>
+    <circle cx="290" cy="52" r="6" fill="#a58bea"/>
+    <circle cx="560" cy="72" r="5" fill="#37b69a"/>
+  </g>
+  <g stroke="#8061e5" stroke-width="6" stroke-linecap="round">
+    <path d="m480 99 28-22m-15 42 37-8m-68-27 10-26M157 400l-25 14m15-36-31 3"/>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(154 61) rotate(9 64 62) scale(.81)">
+      <use xlink:href="#cap" fill="#ffda68" color="#e9a032"/>
+      <g stroke="#553916" stroke-width="10" fill="none" stroke-linecap="round">
+        <path d="M54 42v12m42-12v12M42 77c10 34 56 34 66 0"/>
+      </g>
+    </g>
+    <g transform="translate(318 22) rotate(-14 60 60) scale(.8)">
+      <use xlink:href="#cap" fill="#88ead2" color="#3bb69e"/>
+      <g stroke="#175c55" stroke-width="6" fill="none">
+        <circle cx="75" cy="66" r="40"/>
+        <ellipse cx="75" cy="66" rx="18" ry="40"/>
+        <path d="M35 66h80M42 43q33 9 66 0M42 89q33-9 66 0"/>
+      </g>
+    </g>
+    <g transform="rotate(-11 310 250)" fill="#8961f4" color="#5932be">
+      <use xlink:href="#cap" x="71" y="168"/>
+      <use xlink:href="#cap" x="235" y="168" fill="#a88bff" color="#7655d4"/>
+      <use xlink:href="#cap" x="399" y="168"/>
+      <g stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="m117 265 26-62q3-7 6 0l26 62m-48-19h38"/>
+        <path d="M334 212c-11-19-49-13-49 6 0 21 51 10 51 32 0 20-39 24-53 4"/>
+        <path d="M452 202v64m48-64-47 43m21-19 28 40"/>
+      </g>
+    </g>
+    <g transform="translate(193 358) rotate(-6 100 50)">
+      <rect y="15" width="215" height="101" rx="24" fill="#c4bddd"/>
+      <rect y="15" width="215" height="101" rx="24" fill="url(#side)"/>
+      <rect width="215" height="94" rx="23" fill="#fff"/>
+      <rect width="215" height="94" rx="23" fill="url(#light)"/>
+      <path d="M146 28v23h-78m20-19L68 51l20 19" stroke="#56447e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g transform="translate(435 339) rotate(12 50 50) scale(.68)">
+      <use xlink:href="#cap" fill="#ff9eae" color="#df5c7b"/>
+      <path d="M75 106C-8 53 50 8 75 45c25-37 83 8 0 61" fill="#9e284d"/>
+    </g>
+  </g>
+</svg>

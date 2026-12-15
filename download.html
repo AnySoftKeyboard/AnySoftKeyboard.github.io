@@ -1,41 +1,33 @@
 ---
-layout: default
-title: Download AnySoftKeyboard
-description: Get AnySoftKeyboard from Google Play or F-Droid. Free and open source Android keyboard.
+title: Download
+heading: Download AnySoftKeyboard
+description: Install AnySoftKeyboard for Android from Google Play or F-Droid, set up your keyboard and join the beta or alpha testing channels.
+subtitle: Choose your Android app store. Both versions are free.
+wide: true
 ---
-{% assign content = site.data.site.download %}
-
-<section class="hero-bg text-white text-center py-10 md:py-14">
-  <div class="max-w-4xl mx-auto px-4">
-    <h1 class="text-3xl md:text-4xl font-bold">{{ content.title }}</h1>
-    <p class="text-lg text-white/80 mt-2">{{ content.subtitle }}</p>
-  </div>
-</section>
-
-<section class="py-12 md:py-16 bg-white">
-  <div class="max-w-3xl mx-auto px-4 text-center">
-    <div class="flex flex-wrap gap-8 justify-center mb-12">
-      {% for store in content.stores %}
-      <a href="{{ store.url }}" class="transition-transform hover:-translate-y-1" target="_blank" rel="noopener noreferrer" aria-label="Download on {{ store.name }}">
-        <img src="{{ store.image }}" alt="{{ store.image_alt }}" loading="lazy" class="h-16 w-auto" width="192" height="64">
-      </a>
-      {% endfor %}
+<div class="stores">
+  {% for store in site.data.site.stores %}
+    <a href="{{ store.url }}">
+      <img src="{{ '/images/' | append: store.icon | append: '.png' | relative_url }}" alt="" width="32" height="32">
+      {{ store.name }}
+      {% include icon.html name="external" %}
+    </a>
+  {% endfor %}
+</div>
+<div class="setup">
+  <section class="prose">
+    <h2>After installation</h2>
+    <ol>
+      <li>Open AnySoftKeyboard and follow the setup instructions.</li>
+      <li>Enable the keyboard and select it as your input method.</li>
+      <li>Choose a layout or add a <a href="{{ '/languages/' | relative_url }}">language pack</a>.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Try early releases</h2>
+    <div class="rows">
+      <a href="https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard">Join the Google Play beta {% include icon.html name="external" %}</a>
+      <a href="https://groups.google.com/g/anysoftkeyboard-alpha-testers">Join the alpha testing group {% include icon.html name="external" %}</a>
     </div>
-
-    <div class="bg-gray-50 border border-gray-200 rounded-2xl p-8 max-w-xl mx-auto text-left">
-      <h2 class="text-xl font-bold text-gray-900 mb-4">{{ content.beta.title }}</h2>
-      <ul class="space-y-4" role="list">
-        {% for channel in content.beta.channels %}
-        <li class="feature-item">
-          <strong class="text-gray-900">{{ channel.name }}</strong>: <span class="text-gray-600">{{ channel.description }}</span>
-          {% if channel.link_text %}
-          <a href="{{ channel.url }}" target="_blank" rel="noopener noreferrer" class="text-purple-700 hover:underline">{{ channel.link_text }}</a>
-          {% else %}
-          <a href="{{ channel.url }}" target="_blank" rel="noopener noreferrer" class="text-purple-700 hover:underline">Sign up here</a>
-          {% endif %}
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
+  </section>
+</div>

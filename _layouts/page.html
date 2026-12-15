@@ -1,17 +1,12 @@
 ---
 layout: default
 ---
-<section class="hero-bg text-white text-center py-10 md:py-14">
-  <div class="max-w-4xl mx-auto px-4">
-    <h1 class="text-3xl md:text-4xl font-bold">{{ page.title }}</h1>
-    {% if page.subtitle %}
-    <p class="text-lg text-white/80 mt-2">{{ page.subtitle }}</p>
-    {% endif %}
-  </div>
-</section>
-
-<section class="py-10 md:py-14 bg-white">
-  <div class="max-w-3xl mx-auto px-4 prose">
+<article class="wrap section{% unless page.wide %} narrow{% endunless %}">
+  <header class="page-heading">
+    <h1>{{ page.heading | default: page.title | escape }}</h1>
+    {% if page.subtitle %}<p class="intro">{{ page.subtitle | escape }}</p>{% endif %}
+  </header>
+  <div{% unless page.wide %} class="prose"{% endunless %}>
     {{ content }}
   </div>
-</section>
+</article>

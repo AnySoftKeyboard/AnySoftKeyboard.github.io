@@ -1,21 +1,17 @@
 ---
 layout: default
-title: Page Not Found
+title: Page not found
+description: This page is unavailable. Return to AnySoftKeyboard or get help from the community.
 sitemap: false
+noindex: true
 permalink: /404.html
 ---
-<section class="py-20 md:py-28 bg-white">
-  <div class="max-w-xl mx-auto px-4 text-center">
-    <figure class="mb-8">
-      <img src="/images/phone_404.png" alt="Oops!" loading="lazy" class="max-w-xs mx-auto" width="320" height="auto">
-    </figure>
-    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-      Page <span class="underline decoration-wavy decoration-red-500">nto</span> found!
-    </h1>
-    <p class="text-xl text-gray-600 mb-8">The page you're looking for doesn't exist or has been moved.</p>
-    <div class="flex flex-wrap gap-4 justify-center">
-      <a href="/" class="btn btn-primary">Go Home</a>
-      <a href="https://github.com/AnySoftKeyboard/AnySoftKeyboard/discussions" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Get Help</a>
-    </div>
+<section class="wrap section error-page">
+  <p class="eyebrow">Error 404</p>
+  <h1>Page not found</h1>
+  <p class="intro">Check the address for a typo or try one of these links.</p>
+  <div class="actions">
+    <a href="{{ '/' | relative_url }}" class="button">Back to home</a>
+    <a href="{{ site.data.site.github }}/discussions">Get help {% include icon.html name="external" %}</a>
   </div>
 </section>

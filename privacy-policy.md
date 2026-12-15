@@ -1,7 +1,6 @@
 ---
-layout: page
 title: Privacy Policy
-description: Learn how AnySoftKeyboard handles your data and protects your privacy
+description: How AnySoftKeyboard handles word learning, predictions and contacts on your device, and how to contact the team about privacy.
 permalink: /privacy-policy/
 ---
 
@@ -40,9 +39,8 @@ If you have any questions, comments, or concerns about this Privacy Policy, plea
 - Email us at [playstore.US@evendanan.net](mailto:playstore.US@evendanan.net)
 - Visit the [bug reporting page](https://github.com/AnySoftKeyboard/AnySoftKeyboard/issues)
 
-More information about Android Permissions used in AnySoftKeyboard can be read [here](https://github.com/AnySoftKeyboard/AnySoftKeyboard/wiki/Why-Does-AnySoftKeyboard-Requires-Extra-Permissions).
+Read about [Android permissions used by AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard/wiki/Why-Does-AnySoftKeyboard-Requires-Extra-Permissions).
 
 ---
 
 *Last updated: February 2nd, 2017*
-

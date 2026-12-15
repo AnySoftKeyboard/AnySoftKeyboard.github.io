@@ -1,18 +1,15 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem 'jekyll', '4.3.1'
-gem 'webrick', '~> 1.8'
+gem "jekyll", "~> 4.4"
+gem "webrick", "~> 1.9"
+gem "tzinfo-data", platforms: :windows
 
 group :jekyll_plugins do
-  gem 'jekyll-archives'
-  gem 'jekyll-feed'
-  gem 'jekyll-paginate'
-  gem 'jekyll-seo-tag'
-  gem 'jekyll-sitemap'
+  gem "jekyll-seo-tag", "~> 2.9"
+  gem "jekyll-sitemap", "~> 1.4"
 end
 
-gem 'html-proofer'
-gem 'csv'
-gem 'logger'
-gem 'base64'
-gem 'bigdecimal'
+group :test do
+  gem "html-proofer", "~> 5.2", require: false
+  gem "nokogiri", "~> 1.18", require: false
+end

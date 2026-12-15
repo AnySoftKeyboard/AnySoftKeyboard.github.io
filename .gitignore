@@ -1,18 +1,19 @@
-# Jekyll
+# Jekyll and Bundler
 .sass-cache
 _site
 .jekyll-cache
 .jekyll-metadata
+.bundle/
+vendor/
 
-# Node
-node_modules
+node_modules/
 
-# OS
+# OS and editor
 .DS_Store
 Thumbs.db
-
-# Editor
 *.swp
 *.swo
 .idea
 .vscode
+test-results/
+playwright-report/
