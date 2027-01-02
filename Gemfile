@@ -11,5 +11,5 @@ end
 
 group :test do
   gem "html-proofer", "~> 5.2", require: false
-  gem "nokogiri", "~> 1.18", require: false
+  gem "nokogiri", "~> 1.20", require: false
 end
